@@ -2,11 +2,6 @@
 
 ## Our team members:
 
-* Lu Si Wei
-* Simon Wong Kiung Fu
-* Clarence Yii Zhu Hao
-* Tin Thu Rain
-
 ### 1. Lu Si Wei
 * Student ID: 102765796
 * Program Studying: Bachelor of Computer Science
