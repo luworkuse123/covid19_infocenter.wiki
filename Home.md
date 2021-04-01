@@ -19,7 +19,6 @@
 * Program Studying: Bachelor of Computer Science
 
 ## **The Project that we choose is Covid-19 Information Center**
-[[/images/home vaccine.jpg]]
 
 The project for the task 4, we choose to do a website for Covid-19 Information Center. In the website, we will describe about the vaccines and its affect.
 
